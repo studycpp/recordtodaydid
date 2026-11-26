@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">记录今天做了</string>
+    <string name="title_home">主要</string>
+    <string name="title_option">选项</string>
+    <string name="title_about">关于</string>
+    <string name="str_thanks">感谢您使用此应用程序,希望您可以向我们捐款</string>
+    <string name="str_privacy">隐私声明</string>
+    <string name="str_statement">本软件是免费软件,非常重视用户隐私政策,尊重版权并严格遵守相关的法律规定,请您仔细阅读同意后再继续使用. 1.本软件承诺和遵守不采集,存储,泄露用户的隐私信息,包括但不限于用户的账号,通信录等,IMEI号,MAC地址,IP地址等. 2.本软件需要的权限为内置编程组件和执行功能所固有. 3.本软件使用的素材内容为免费的或者经过版权人授权的素材,但如果您发现本软件的内容侵犯了您的版权或者隐私,请告知我们. xu777@outlook.com</string>
+    <string name="option_language">语言</string>
+    <string name="option_update_check">检查更新</string>
+    <string name="option_update_auto_switch">自动检查升级开关</string>
+    <string name="option_update_info_last_version">你正在使用最新版本软件</string>
+    <string name="option_update_info_check_error">检查失败,请稍后再试</string>
+    <string name="option_update_info_find_new">发现新版本软件,是否升级</string>
+    <string name="str_cancel">取消</string>
+    <string name="option_update_ok">升级</string>
+    <string name="str_other_app">其他软件</string>
+    <string name="option_language_system">系统默认值</string>
+    <string name="str_confirm">确认</string>
+    <string name="option_add_items">添加项目</string>
+    <string name="option_delete_items">删除项目</string>
+    <string name="option_exists_item_and_must_delete">必须先删除现有项目，然后才能添加新项目</string>
+</resources>

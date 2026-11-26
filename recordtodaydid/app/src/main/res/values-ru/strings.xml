@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RecordTodayDid</string>
+    <string name="title_home">главный</string>
+    <string name="title_option">вариант</string>
+    <string name="title_about">относительно</string>
+    <string name="str_thanks">благодарим вас за использование этого приложения и надеемся, что вы сможете сделать нам пожертвование</string>
+    <string name="str_privacy">заявление о конфиденциальности</string>
+    <string name="str_statement">это программное обеспечение является свободным программным обеспечением, придает большое значение политике конфиденциальности пользователя, уважает авторские права и строго соблюдает соответствующие законы и правила, пожалуйста, внимательно прочтите и согласитесь, прежде чем продолжать использование. 1. Программное обеспечение обещает и обязуется не собирать, не хранить и не раскрывать личную информацию пользователя, включая, помимо прочего, учетную запись пользователя, адресную книгу, номер IMEI, MAC-адрес, IP-адрес и т. д. 2. Программное обеспечение требует разрешений, которые присущи встроенным программным компонентам и функциям выполнения. 3. Содержимое материалов, используемых в этом программном обеспечении, является бесплатным или разрешено владельцем авторских прав, но если вы обнаружите, что содержимое этого программного обеспечения нарушает ваши авторские права или конфиденциальность, сообщите нам об этом. xu777@outlook.com</string>
+    <string name="option_language">языке</string>
+    <string name="option_update_check">проверить наличие обновлений</string>
+    <string name="option_update_auto_switch">автоматически проверять наличие обновлений коммутаторов</string>
+    <string name="option_update_info_last_version">вы используете последнюю версию программного обеспечения</string>
+    <string name="option_update_info_check_error">проверка не пройдена, пожалуйста, повторите попытку позже</string>
+    <string name="option_update_info_find_new">стоит ли обновлять новую версию программного обеспечения</string>
+    <string name="str_cancel">Отмена</string>
+    <string name="option_update_ok">Обновлять</string>
+    <string name="str_other_app">другое программное обеспечение</string>
+    <string name="option_language_system">умолчанию в системе</string>
+    <string name="str_confirm">Подтверждать</string>
+    <string name="option_add_items">Добавить элементы</string>
+    <string name="option_delete_items">Удаление элементов</string>
+    <string name="option_exists_item_and_must_delete">Существующий элемент должен быть удален перед добавлением нового элемента</string>
+</resources>

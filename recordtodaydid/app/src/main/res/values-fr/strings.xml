@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RecordTodayDid</string>
+    <string name="title_home">Principal</string>
+    <string name="title_option">Options</string>
+    <string name="title_about">Environ</string>
+    <string name="str_thanks">Merci d’utiliser cette application et j’espère que vous pourrez nous faire un don</string>
+    <string name="str_privacy">Déclaration de confidentialité</string>
+    <string name="str_statement">Ce logiciel est un logiciel libre, attache une grande importance à la politique de confidentialité de l’utilisateur, respecte les droits d’auteur et se conforme strictement aux lois et règlements en vigueur, veuillez lire et accepter attentivement avant de continuer à l’utiliser. 1. Le logiciel promet et s’engage à ne pas collecter, stocker ou divulguer les informations privées de l’utilisateur, y compris, mais sans s’y limiter, le compte de l’utilisateur, le carnet d’adresses, le numéro IMEI, l’adresse MAC, l’adresse IP, etc. 2. Le logiciel nécessite des autorisations inhérentes aux composants de programmation intégrés et aux fonctions d’exécution. 3. Le contenu du matériel utilisé dans ce logiciel est gratuit ou autorisé par le propriétaire du droit d’auteur, mais si vous constatez que le contenu de ce logiciel viole vos droits d’auteur ou votre vie privée, veuillez nous le faire savoir. xu777@outlook.com</string>
+    <string name="option_language">Langue</string>
+    <string name="option_update_check">Vérifier la mise à jour</string>
+    <string name="option_update_auto_switch">Commutateur de mise à jour de vérification automatique</string>
+    <string name="option_update_info_last_version">Vous utilisez la dernière version</string>
+    <string name="option_update_info_check_error">La vérification a échoué, veuillez réessayer plus tard</string>
+    <string name="option_update_info_find_new">Découverte d’une nouvelle version, avez-vous besoin d’une mise à niveau</string>
+    <string name="str_cancel">Annuler</string>
+    <string name="option_update_ok">Mettre à jour</string>
+    <string name="str_other_app">Autres logiciels</string>
+    <string name="option_language_system">Système par défaut</string>
+    <string name="str_confirm">Confirmer</string>
+    <string name="option_add_items">Ajouter des articles</string>
+    <string name="option_delete_items">Supprimer des éléments</string>
+    <string name="option_exists_item_and_must_delete">L’élément existant doit être supprimé avant que le nouvel élément puisse être ajouté</string>
+</resources>

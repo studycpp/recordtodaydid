@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RecordTodayDid</string>
+    <string name= "title_home">기본</string>
+    <string name="title_option">옵션</string>
+    <string name="title_about">대해</string>
+    <string name="str_thanks">이 앱을 사용해 주셔서 감사드리며 기부할 수 있기를 바랍니다.</string>
+    <string name="str_privacy">개인정보취급방침</string>
+    <string name="str_statement">이 소프트웨어는 무료 소프트웨어이며, 사용자의 개인 정보 보호 정책을 매우 중요하게 생각하며, 저작권을 존중하고, 관련 법률 및 규정을 엄격히 준수하므로 계속 사용하기 전에 주의 깊게 읽고 동의하십시오. 1. 소프트웨어는 사용자 계정, 주소록, IMEI 번호, MAC 주소, IP 주소 등을 포함하되 이에 국한되지 않는 사용자의 개인 정보를 수집, 저장 또는 공개하지 않을 것을 약속하고 준수합니다. 2. 소프트웨어에는 내장 프로그래밍 구성 요소 및 실행 기능에 내재된 권한이 필요합니다. 3. 이 소프트웨어에 사용된 자료의 내용은 무료이거나 저작권 소유자가 승인한 것이지만 이 소프트웨어의 내용이 귀하의 저작권 또는 개인 정보를 침해한다고 판단되면 당사에 알려주십시오. xu777@outlook.com</string>
+    <string name= "option_language">언어</string>
+    <string name="option_update_check">업데이트 확인</string>
+    <string name="option_update_auto_switch">자동으로 업그레이드 스위치를 확인합니다</string>
+    <string name="option_update_info_last_version">최신 버전의 소프트웨어를 사용하고</string>
+    <string name="option_update_info_check_error">확인에 실패했습니다. 나중에 다시 시도하십시오.</string>
+    <string name="option_update_info_find_new">소프트웨어의 새 버전을 업그레이드할지 여부</string>
+    <string name="str_cancel">취소</string>
+    <string name="option_update_ok">업데이트</string>
+    <string name="str_other_app">다른 소프트웨어</string>
+    <string name="option_language_system">시스템 기본값</string>
+    <string name="str_confirm">확인합니다</string>
+    <string name="option_add_items">항목 추가</string>
+    <string name="option_delete_items">항목 삭제</string>
+    <string name="option_exists_item_and_must_delete">새 항목을 추가하려면 먼저 기존 항목을 삭제해야 합니다</string>
+</resources>

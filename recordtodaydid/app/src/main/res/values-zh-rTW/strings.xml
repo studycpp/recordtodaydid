@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">記錄今天做了</string>
+    <string name="title_home">主要</string>
+    <string name="title_option">選項</string>
+    <string name="title_about">關於</string>
+    <string name="str_thanks">感謝您使用此應用程式,希望您可以向我們捐款</string>
+    <string name="str_privacy">隱私聲明</string>
+    <string name="str_statement">本軟體是免費軟體,非常重視用戶隱私政策,尊重版權並嚴格遵守相關的法律規定,請您仔細閱讀同意後再繼續使用. 1.本軟體承諾和遵守不採集,存儲,洩露使用者的隱私資訊,包括但不限於使用者的帳號,通信錄等,IMEI號,MAC位址,IP位址等. 2.本軟體需要的許可權為內置程式設計元件和執行功能所固有. 3.本軟體使用的素材內容為免費的或者經過版權人授權的素材,但如果您發現本軟體的內容侵犯了您的版權或者隱私,請告知我們. xu777@outlook.com</string>
+    <string name="option_language">語言</string>
+    <string name="option_update_check">檢查更新</string>
+    <string name="option_update_auto_switch">自動檢查升級開關</string>
+    <string name="option_update_info_last_version">你正在使用最新版本軟體</string>
+    <string name="option_update_info_check_error">檢查失敗,請稍後再試</string>
+    <string name="option_update_info_find_new">發現新版本軟體,是否升級</string>
+    <string name="str_cancel">取消</string>
+    <string name="option_update_ok">更新</string>
+    <string name="str_other_app">其他軟體</string>
+    <string name="option_language_system">系統預設值</string>
+    <string name="str_confirm">確認</string>
+    <string name="option_add_items">添加專案</string>
+    <string name="option_delete_items">刪除專案</string>
+    <string name="option_exists_item_and_must_delete">必須先刪除現有專案，然後才能添加新專案</string>
+</resources>

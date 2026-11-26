@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ΕγγραφήΣήμεραDid</string>
+    <string name="title_home">πρωτεύον</string>
+    <string name="title_option">eπιλογές</string>
+    <string name="title_about">πληροφορίες</string>
+    <string name="str_thanks">σας ευχαριστούμε για τη χρήση αυτής της εφαρμογής και ελπίζουμε ότι μπορείτε να μας δωρίσετε</string>
+    <string name="str_privacy">δήλωση προστασίας προσωπικών δεδομένων</string>
+    <string name="str_statement">αυτό το λογισμικό είναι ελεύθερο λογισμικό, αποδίδει μεγάλη σημασία στην πολιτική απορρήτου του χρήστη, σέβεται τα πνευματικά δικαιώματα και συμμορφώνεται αυστηρά με τους σχετικούς νόμους και κανονισμούς, διαβάστε και συμφωνήστε προσεκτικά πριν συνεχίσετε να χρησιμοποιείτε. 1. Το λογισμικό υπόσχεται και συμμορφώνεται να μην συλλέγει, αποθηκεύει ή αποκαλύπτει τις προσωπικές πληροφορίες του χρήστη, συμπεριλαμβανομένων, ενδεικτικά, του λογαριασμού, του βιβλίου διευθύνσεων, του αριθμού IMEI, της διεύθυνσης MAC, της διεύθυνσης IP κ.λπ. 2. Το λογισμικό απαιτεί δικαιώματα που είναι εγγενή στα ενσωματωμένα στοιχεία προγραμματισμού και στις λειτουργίες εκτέλεσης. 3. Το περιεχόμενο των υλικών που χρησιμοποιούνται σε αυτό το λογισμικό είναι ελεύθερο ή εξουσιοδοτημένο από τον κάτοχο των πνευματικών δικαιωμάτων, αλλά εάν διαπιστώσετε ότι το περιεχόμενο αυτού του λογισμικού παραβιάζει τα πνευματικά δικαιώματα ή το απόρρητό σας, ενημερώστε μας. xu777@outlook.com</string>
+    <string name="option_language">γλώσσα</string>
+    <string name="option_update_check">έλεγχος για ενημερώσεις</string>
+    <string name="option_update_auto_switch">Αυτόματος έλεγχος για διακόπτες αναβάθμισης</string>
+    <string name="option_update_info_last_version">χρησιμοποιείτε την πιο πρόσφατη έκδοση του λογισμικού</string>
+    <string name="option_update_info_check_error">ο έλεγχος απέτυχε, προσπαθήστε ξανά αργότερα</string>
+    <string name="option_update_info_find_new">εάν θα αναβαθμίσετε τη νέα έκδοση του λογισμικού</string>
+    <string name="str_cancel">Ακυρώνω</string>
+    <string name="option_update_ok">Ενημερώνω</string>
+    <string name="str_other_app">άλλο λογισμικό</string>
+    <string name="option_language_system">προεπιλογή συστήματος</string>
+    <string name="str_confirm">Επιβεβαιώνω</string>
+    <string name="option_add_items">Προσθήκη στοιχείων</string>
+    <string name="option_delete_items">Διαγραφή στοιχείων</string>
+    <string name="option_exists_item_and_must_delete">Το υπάρχον στοιχείο πρέπει να διαγραφεί για να είναι δυνατή η προσθήκη του νέου στοιχείου</string>
+
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RecordTodayDid</string>
+    <string name="title_home">primario</string>
+    <string name="title_option">opzione</string>
+    <string name="title_about">circa</string>
+    <string name="str_thanks">grazie per aver utilizzato questa app e spero che tu possa donarci</string>
+    <string name="str_privacy">informativa sulla privacy</string>
+    <string name="str_statement">questo software è software libero, attribuisce grande importanza alla politica sulla privacy dell utente, rispetta il copyright e rispetta rigorosamente le leggi e i regolamenti pertinenti, si prega di leggere e accettare attentamente prima di continuare a utilizzare. 1. Il software promette e rispetta di non raccogliere, archiviare o divulgare le informazioni private dell utente, inclusi, a titolo esemplificativo ma non esaustivo, l account dell utente, la rubrica, il numero IMEI, l indirizzo MAC, l indirizzo IP, ecc. 2. Il software richiede autorizzazioni inerenti ai componenti di programmazione integrati e alle funzioni di esecuzione. 3. Il contenuto dei materiali utilizzati in questo software è gratuito o autorizzato dal proprietario del copyright, ma se ritieni che il contenuto di questo software violi il tuo copyright o la tua privacy, ti preghiamo di comunicarcelo. xu777@outlook.com</string>
+    <string name="option_language">lingua</string>
+    <string name="option_update_check">verificare la presenza di aggiornamenti</string>
+    <string name="option_update_auto_switch">controlla automaticamente gli switch di aggiornamento</string>
+    <string name="option_update_info_last_version">stai utilizzando l ultima versione del software</string>
+    <string name="option_update_info_check_error">controllo non riuscito, riprova più tardi</string>
+    <string name="option_update_info_find_new">se aggiornare la nuova versione del software</string>
+    <string name="str_cancel">Annulla</string>
+    <string name="option_update_ok">Aggiornare</string>
+    <string name="str_other_app">altri software</string>
+    <string name="option_language_system">default del sistema</string>
+    <string name="str_confirm">Confermare</string>
+    <string name="option_add_items">Aggiungere elementi</string>
+    <string name="option_delete_items">Elimina elementi</string>
+    <string name="option_exists_item_and_must_delete">L\'elemento esistente deve essere eliminato prima di poter essere aggiunto al nuovo elemento</string>
+
+</resources>

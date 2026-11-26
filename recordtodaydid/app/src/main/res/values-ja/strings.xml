@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RecordTodayDid</string>
+    <string name="title_home">メイン</string>
+    <string name="title_option">選定</string>
+    <string name="title_about">について</string>
+    <string name="str_thanks">このアプリを使用していただきありがとうございます、そしてあなたが私たちに寄付できることを願っています</string>
+    <string name="str_privacy">プライバシーに関する声明</string>
+    <string name="str_statement">このソフトウェアはフリーソフトウェアであり、ユーザーのプライバシーポリシーを非常に重要視し、著作権を尊重し、関連する法律および規制を厳守します。使用を続ける前によく読んで同意してください。 1.ソフトウェアは、ユーザーのアカウント、アドレス帳、IMEI番号、MACアドレス、IPアドレスなどを含むがこれらに限定されないユーザーの個人情報を収集、保存、または開示しないことを約束し、遵守します。 2.ソフトウェアには、組み込みのプログラミングコンポーネントと実行機能に固有の権限が必要です。 3.このソフトウェアで使用されている資料の内容は、著作権所有者によって無料または許可されていますが、このソフトウェアの内容があなたの著作権またはプライバシーを侵害していることが判明した場合は、お知らせください。 xu777@outlook.com</string>
+    <string name="option_language">言語</string>
+    <string name="option_update_check">アップデートの確認</string>
+    <string name="option_update_auto_switch">自動チェック更新</string>
+    <string name="option_update_info_last_version">最新バージョンのソフトウェアを使用している</string>
+    <string name="option_update_info_check_error">チェックに失敗しました。後でもう一度やり直してください</string>
+    <string name="option_update_info_find_new">ソフトウェアの新しいバージョンを検出し、それらをアップグレードするかどうか</string>
+    <string name="str_cancel">キャンセル</string>
+    <string name="option_update_ok">更新</string>
+    <string name="str_other_app">その他のソフトウェア</string>
+    <string name="option_language_system">システムデフォルト</string>
+    <string name="str_confirm">確認する</string>
+    <string name="option_add_items">アイテムの追加</string>
+    <string name="option_delete_items">アイテムの削除</string>
+    <string name="option_exists_item_and_must_delete">新しいアイテムを追加する前に、既存のアイテムを削除する必要があります</string>
+</resources>

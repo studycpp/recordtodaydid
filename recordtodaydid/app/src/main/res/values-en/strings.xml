@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RecordTodayDid</string>
+    <string name="title_home">primary</string>
+    <string name="title_option">option</string>
+    <string name="title_about">about</string>
+    <string name="str_thanks">thank you for using this app and hope you can donate to us</string>
+    <string name="str_privacy">privacy statement</string>
+    <string name="str_statement">this software is free software, attaches great importance to the user s privacy policy, respects copyright and strictly abides by relevant laws and regulations, please read and agree carefully before continuing to use. 1. The software promises and abides not to collect, store, or disclose the user s private information, including but not limited to the user s account, address book, IMEI number, MAC address, IP address, etc. 2. The software requires permissions that are inherent in the built-in programming components and execution functions. 3. The content of the materials used in this software is free or authorized by the copyright owner, but if you find that the content of this software violates your copyright or privacy, please let us know. xu777@outlook.com</string>
+    <string name="option_language">Language</string>
+    <string name="option_update_check">check for updates</string>
+    <string name="option_update_auto_switch">automatically check for upgrade switch</string>
+    <string name="option_update_info_last_version">you are using the latest version of the software</string>
+    <string name="option_update_info_check_error">check failed, please try again later</string>
+    <string name="option_update_info_find_new">whether to upgrade the new version of the software</string>
+    <string name="str_cancel">Cancel</string>
+    <string name="option_update_ok">Update</string>
+    <string name="str_other_app">other software</string>
+    <string name="option_language_system">System Default</string>
+    <string name="str_confirm">Confirm</string>
+    <string name="option_add_items">Add items</string>
+    <string name="option_delete_items">Delete items</string>
+    <string name="option_exists_item_and_must_delete">Existing item must be deleted before the new item can be added</string>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RecordTodayDid</string>
+    <string name="title_home">primary</string>
+    <string name="title_option">opção</string>
+    <string name="title_about">sobre</string>
+    <string name="str_thanks">obrigado por usar este aplicativo e espero que você possa doar para nós</string>
+    <string name="str_privacy">declaração de privacidade</string>
+    <string name="str_statement">este software é um software livre, atribui grande importância à política de privacidade do usuário, respeita os direitos autorais e cumpre rigorosamente as leis e regulamentos relevantes, leia e concorde cuidadosamente antes de continuar a usar. 1. O software promete e cumpre não coletar, armazenar ou divulgar as informações privadas do usuário, incluindo, mas não se limitando à conta do usuário, catálogo de endereços, número IMEI, endereço MAC, endereço IP, etc. 2. O software requer permissões inerentes aos componentes de programação integrados e funções de execução. 3. O conteúdo dos materiais usados neste software é gratuito ou autorizado pelo proprietário dos direitos autorais, mas se você achar que o conteúdo deste software viola seus direitos autorais ou privacidade, informe-nos. xu777@outlook.com</string>
+    <string name="option_language">idioma</string>
+    <string name="option_update_check">verificar se há atualizações</string>
+    <string name="option_update_auto_switch">verificar automaticamente se há opções de atualização</string>
+    <string name="option_update_info_last_version">você estiver usando a versão mais recente do software</string>
+    <string name="option_update_info_check_error">verificação falhou, tente novamente mais tarde</string>
+    <string name="option_update_info_find_new">se a nova versão do software deve ser atualizada</string>
+    <string name="str_cancel">Cancelar</string>
+    <string name="option_update_ok">Atualização</string>
+    <string name="str_other_app">outro software</string>
+    <string name="option_language_system">padrão do sistema</string>
+    <string name="str_confirm">Confirmar</string>
+    <string name="option_add_items">Adicionar itens</string>
+    <string name="option_delete_items">Excluir itens</string>
+    <string name="option_exists_item_and_must_delete">O item existente deve ser excluído antes que o novo item possa ser adicionado</string>
+
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name= "app_name">RecordTodayDid</string>
+    <string name= "title_home">رئيسي</string>
+    <string name= "title_option"> الخيار</string>
+    <string name= "title_about"> حول</string>
+    <string name= "str_thanks">شكرا لك على استخدام هذا التطبيق ونأمل أن تتمكن من التبرع لنا</string>
+    <string name= "str_privacy"> بيان الخصوصية</string>
+    <string name= "str_statement">هذا البرنامج هو برنامج مجاني ، يعلق أهمية كبيرة على سياسة خصوصية المستخدم ، ويحترم حقوق الطبع والنشر ويلتزم بصرامة بالقوانين واللوائح ذات الصلة ، يرجى القراءة والموافقة بعناية قبل الاستمرار في الاستخدام. 1. يعد البرنامج ويلتزم بعدم جمع أو تخزين أو الكشف عن معلومات المستخدم الخاصة ، بما في ذلك على سبيل المثال لا الحصر حساب المستخدم ودفتر العناوين ورقم IMEI وعنوان MAC وعنوان IP وما إلى ذلك. 2. يتطلب البرنامج أذونات متأصلة في مكونات البرمجة المضمنة ووظائف التنفيذ. 3. محتوى المواد المستخدمة في هذا البرنامج مجاني أو مصرح به من قبل مالك حقوق الطبع والنشر ، ولكن إذا وجدت أن محتوى هذا البرنامج ينتهك حقوق الطبع والنشر أو الخصوصية الخاصة بك ، فيرجى إخبارنا بذلك. xu777@outlook.com</string>
+    <string name= "option_language">اللغة</string>
+    <string name= "option_update_check"> التحقق من وجود تحديث</string>
+    <string name= "option_update_auto_switch"> التحقق التلقائي من مفتاح التحديث</string>
+    <string name= "option_update_info_last_version"> أنت تستخدم أحدث إصدار</string>
+    <string name= "option_update_info_check_error">فشل الفحص ، يرجى المحاولة مرة أخرى لاحقا</string>
+    <string name= "option_update_info_find_new"> اكتشاف إصدار جديد ، هل تحتاج إلى الترقية</string>
+    <string name= "str_cancel"> إلغاء</string>
+    <string name= "str_confirm"> تأكيد</string>
+    <string name= "option_update_ok">تحديث</string>
+    <string name= "str_other_app">برامج أخرى</string>
+    <string name= "option_language_system"> النظام الافتراضي</string>
+    <string name="option_add_items">إضافة عناصر</string>
+    <string name="option_delete_items">حذف العناصر</string>
+    <string name="option_exists_item_and_must_delete">يجب حذف العنصر الموجود قبل إضافة العنصر الجديد</string>
+
+</resources>

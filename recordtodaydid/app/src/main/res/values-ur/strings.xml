@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RecordTodayDid</string>
+    <string name="title_home">مین</string>
+    <string name="title_option">اختم اختیار</string>
+    <string name="title_about">کا</string>
+    <string name="str_thanks" >اس ایپلی کیشن کو استعمال کرنے کے لئے آپ کا شکریہ اور امید ہے کہ آپ ہمیں عطیہ کرسکتے ہیں</string>
+    <string name="str_privacy" > رازداری کا بیان</string>
+    <string name="str_statement" >یہ سوفٹوفر بے نیاز اور بہت ارزش ہے کارساز خصوصی پولیس. ہم کاپیرائیٹ حقوق کا احترام کرتے ہیں اور مستحکم قانون قانون قانون کے ساتھ پورا کرتے ہیں. لطفا آپ اسے استعمال کرنے سے پہلے پڑھ اور موافق رہیں 1. یہ سائٹوفور کا وعدہ کرتا ہے اور اس پر قائم رہتا ہے کہ کارساز کی خصوصی معلومات کو جمع, ذخیره یا ظاہر نہ کرے، لیکن کارساز کی حساب، اپنا ارتباط لیست، IMEI نمبر، MAC آدرس، IP آدرس، غیر ممکن ہے 2. اس سوفٹوفر کے لئے ضرورت کی اجازت پیدا ہوئی پروگرامینگ رغتوں اور عملکرد فعالکیوں کے لئے ملتی ہیں 3. اس سوفٹر میں استعمال کئے جاتے ہیں کہ کاپیریریٹ حقوق مالک کے ذریعہ منفی یا اجازت دیئے جاتے ہیں، لیکن اگر آپ کو یہ سافٹر کے منصوبے آپ کے کاپیریٹ حقوق یا خصوصی کے ذریعہ غلط ہوتے ہیں، آپ ہمیں خبر دیں xu777@outlook.com</string>
+    <string name="option_language"> زبان</string>
+    <string name="option_update_check">اپ ڈیٹ کے لئے چیک کریں</string>
+    <string name="option_update_auto_switch">آٹو چیک اپ ڈیٹ سوئچ</string>
+    <string name="option_update_info_last_version" >آپ تازہ ترین ورژن استعمال کر رہے ہیں</string>
+    <string name="option_update_info_check_error">چیک ناکام ہو گیا، براہ کرم بعد میں دوبارہ کوشش کریں</string>
+    <string name="option_update_info_find_new">ایک نیا ورژن دریافت کرتے ہوئے، کیا آپ کو اپ گریڈ کرنے کی ضرورت ہے</string>
+    <string name="str_cancel">کیسل</string>
+    <string name="str_confirm">تصدیق</string>
+    <string name="option_update_ok">تازہ کاری</string>
+    <string name="str_other_app">ادر سافٹ ویئر</string>
+    <string name="option_language_system"> سسٹم ڈیفالٹ</string>
+    <string name="option_add_items">آئٹمز شامل کریں</string>
+    <string name="option_delete_items">اشیاء حذف کریں</string>
+    <string name="option_exists_item_and_must_delete">نیا آئٹم شامل کرنے سے پہلے موجودہ آئٹم کو حذف کرنا ضروری ہے</string>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RecordTodayDid</string>
+    <string name="title_home">voornaamste</string>
+    <string name="title_option">Opties</string>
+    <string name="title_about">betreffende</string>
+    <string name="str_thanks">Bedankt voor het gebruik van deze app en ik hoop dat je aan ons kunt doneren</string>
+    <string name="str_privacy">Privacyverklaring</string>
+    <string name="str_statement">Deze software is gratis software, hecht veel belang aan het privacybeleid van de gebruiker, respecteert het auteursrecht en houdt zich strikt aan de relevante wet- en regelgeving, lees en ga zorgvuldig akkoord voordat u doorgaat met gebruik. 1. De software belooft en houdt zich niet aan het verzamelen, opslaan of openbaar maken van de privégegevens van de gebruiker, inclusief maar niet beperkt tot het account, het adresboek, het IMEI-nummer, het MAC-adres, het IP-adres, enz. van de gebruiker. 2. De software vereist machtigingen die inherent zijn aan de ingebouwde programmeercomponenten en uitvoeringsfuncties. 3. De inhoud van het materiaal dat in deze software wordt gebruikt, is gratis of geautoriseerd door de eigenaar van het auteursrecht, maar als u vindt dat de inhoud van deze software uw auteursrecht of privacy schendt, laat het ons dan weten. xu777@outlook.com</string>
+    <string name="option_language">Taal</string>
+    <string name="option_update_check">Controleren op updates</string>
+    <string name="option_update_auto_switch">Automatisch de upgradeschakelaar controleren</string>
+    <string name="option_update_info_last_version">U gebruikt de nieuwste versie van de software</string>
+    <string name="option_update_info_check_error">De controle is mislukt, probeer het later opnieuw</string>
+    <string name="option_update_info_find_new">Ontdek nieuwe versies van de software en of u deze moet upgraden</string>
+    <string name="str_cancel">Annuleren</string>
+    <string name="option_update_ok">Update</string>
+    <string name="str_other_app">Overige software</string>
+    <string name="option_language_system">Systeemstandaard</string>
+    <string name="str_confirm">Bevestigen</string>
+    <string name="option_add_items">Items toevoegen</string>
+    <string name="option_delete_items">Items verwijderen</string>
+    <string name="option_exists_item_and_must_delete">Bestaand item moet worden verwijderd voordat het nieuwe item kan worden toegevoegd</string>
+
+</resources>

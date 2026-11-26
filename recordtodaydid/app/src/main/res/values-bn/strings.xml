@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RecordTodayDid</string>
+    <string name="title_home">মূল</string>
+    <string name="title_option">অপশন</string>
+    <string name="title_about">সম্পর্কে</string>
+    <string name="str_thanks">এই অ্যাপ্লিকেশন ব্যবহার করার জন্য ধন্যবাদ এবং আশা করি আপনি আমাদের কাছে দান করতে পারেন</string>
+    <string name="str_privacy">ব্যক্তিগত বিবৃতি</string>
+    <string name="str_statement">এই সফ্টওয়্যারটি বিনামূল্যে সফ্টওয়্যার, ব্যবহারকারীর গোপনীয়তা নীতিকে অত্যন্ত গুরুত্ব দেয়, কপিরাইটকে সম্মান করে এবং প্রাসঙ্গিক আইন এবং প্রবিধানগুলি কঠোরভাবে মেনে চলে, দয়া করে ব্যবহার চালিয়ে যাওয়ার আগে সাবধানে পড়ুন এবং সম্মত হন। 1. সফ্টওয়্যারটি ব্যবহারকারীর অ্যাকাউন্ট, ঠিকানা বই, আইএমইআই নম্বর, ম্যাক ঠিকানা, আইপি ঠিকানা ইত্যাদি সহ ব্যবহারকারীর ব্যক্তিগত তথ্য সংগ্রহ, সঞ্চয় বা প্রকাশ না করার প্রতিশ্রুতি দেয় এবং মেনে চলে। 2. সফ্টওয়্যার অন্তর্নির্মিত প্রোগ্রামিং উপাদান এবং এক্সিকিউশন ফাংশন অন্তর্নিহিত যে অনুমতি প্রয়োজন. 3. এই সফ্টওয়্যারে ব্যবহৃত উপকরণগুলির সামগ্রী বিনামূল্যে বা কপিরাইটের মালিক দ্বারা অনুমোদিত, তবে যদি আপনি দেখতে পান যে এই সফ্টওয়্যারটির সামগ্রী আপনার কপিরাইট বা গোপনীয়তা লঙ্ঘন করে তবে দয়া করে আমাদের জানান। xu777@outlook.com</string>
+    <string name="option_language">ভাষা</string>
+    <string name="option_update_check">আপডেট করার জন্য পরীক্ষা করুন</string>
+    <string name="option_update_auto_switch">স্বয়ংক্রিয়ভাবে আপডেট পরীক্ষা করুন</string>
+    <string name="option_update_info_last_version">আপনি সর্বশেষ সংস্করণ</string>
+    <string name="option_update_info_check_error">পরীক্ষা ব্যর্থ, অনুগ্রহ করে পরে আবার চেষ্টা করুন</string>
+    <string name="option_update_info_find_new">একটি নতুন সংস্করণ ডিস্কোর করা হচ্ছে, আপনাকে কি একটি নতুন সংস্করণ উন্নত করতে হবে </string>
+    <string name="str_cancel">বাতিল করুন</string>
+    <string name="str_confirm">নিশ্চিত করো</string>
+    <string name="option_update_ok">"আধুনিকীকরণট "</string>
+    <string name="str_other_app">অন্যান্য সফটওয়্যার</string>
+    <string name="option_language_system">সিস্টেম ডিফল্ট</string>
+    <string name="option_add_items">বিষয়োপকরণসমূহ যোগ করুন</string>
+    <string name="option_delete_items">বিষয়োপকরণসমূহ মুছে ফেলুন</string>
+    <string name="option_exists_item_and_must_delete">নতুন আইটেমটি যোগ করার আগে বিদ্যমান আইটেমটি অবশ্যই মোছা উচিত</string>
+
+</resources>

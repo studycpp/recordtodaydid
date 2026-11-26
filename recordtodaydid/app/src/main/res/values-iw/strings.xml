@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RecordTodayDid</string>
+    <string name="title_home">רָאשִׁי</string>
+    <string name="title_option">אוֹפְּצִיָה</string>
+    <string name="title_about">על אודות</string>
+    <string name="str_thanks">תודה על השימוש באפליקציה זו ומקווה שתוכל לתרום לנו</string>
+    <string name="str_privacy">הצהרת פרטיות</string>
+    <string name="str_statement">תוכנה זו היא תוכנה חופשית, מייחסת חשיבות רבה למדיניות הפרטיות של המשתמש, מכבדת זכויות יוצרים ומצייתת בקפדנות לחוקים ולתקנות הרלוונטיים, אנא קרא והסכים בעיון לפני המשך השימוש. 1. התוכנה מבטיחה ומצייתת שלא לאסוף, לאחסן או לחשוף את המידע הפרטי של המשתמש, כולל אך לא מוגבל לחשבון המשתמש, פנקס הכתובות, מספר IMEI, כתובת MAC, כתובת IP וכו . 2. התוכנה דורשת הרשאות הטבועות ברכיבי התכנות המובנים ובפונקציות הביצוע. 3. תוכן החומרים המשמשים בתוכנה זו ניתן בחינם או מורשה על ידי בעל זכויות היוצרים, אך אם תגלה שהתוכן של תוכנה זו מפר את זכויות היוצרים או הפרטיות שלך, אנא הודע לנו על כך. xu777@outlook.com</string>
+    <string name="option_language">שפה</string>
+    <string name="option_update_check">בדוק עדכונים</string>
+    <string name="option_update_auto_switch">מתג עדכון בדיקה אוטומטי</string>
+    <string name="option_update_info_last_version">אתה משתמש בגרסה העדכנית ביותר</string>
+    <string name="option_update_info_check_error">הבדיקה נכשלה, אנא נסה שוב מאוחר יותר</string>
+    <string name="option_update_info_find_new">מגלה גרסה חדשה, האם עליך לשדרג</string>
+    <string name="str_cancel">לְבַטֵל</string>
+    <string name="option_update_ok">עדכון</string>
+    <string name="str_other_app">תוכנות אחרות</string>
+    <string name="str_confirm">לאשר</string>
+    <string name="option_language_system">ברירת מחדל של המערכת</string>
+    <string name="option_add_items">הוספת פריטים</string>
+    <string name="option_delete_items">מחיקת פריטים</string>
+    <string name="option_exists_item_and_must_delete">יש למחוק פריט קיים לפני שניתן יהיה להוסיף את הפריט החדש</string>
+
+</resources>

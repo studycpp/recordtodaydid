@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RecordTodayDid</string>
+    <string name="title_home">Ana</string>
+    <string name="title_option">Seçenek</string>
+    <string name="title_about">Hakkında</string>
+    <string name="str_thanks">Bu uygulamayı kullandığınız için teşekkür ederiz ve bize bağışta bulunabileceğinizi umuyoruz</string>
+    <string name="str_privacy">Gizlilik Bildirimi</string>
+    <string name="str_statement">Bu yazılım ücretsiz bir yazılımdır, kullanıcının gizlilik politikasına büyük önem verir, telif haklarına saygı duyar ve ilgili yasa ve yönetmeliklere sıkı sıkıya uyar, lütfen kullanmaya devam etmeden önce dikkatlice okuyun ve kabul edin. 1. Yazılım, kullanıcının hesabı, adres defteri, IMEI numarası, MAC adresi, IP adresi vb. dahil ancak bunlarla sınırlı olmamak üzere kullanıcının özel bilgilerini toplamamayı, saklamamayı veya ifşa etmemeyi taahhüt eder ve buna uyar. 2. Yazılım, yerleşik programlama bileşenlerinde ve yürütme işlevlerinde bulunan izinleri gerektirir. 3. Bu yazılımda kullanılan materyallerin içeriği ücretsizdir veya telif hakkı sahibi tarafından yetkilendirilmiştir, ancak bu yazılımın içeriğinin telif hakkınızı veya gizliliğinizi ihlal ettiğini fark ederseniz, lütfen bize bildirin. xu777@outlook.com</string>
+    <string name="option_language">Dil</string>
+    <string name="option_update_check">Güncellemeleri kontrol ediniz</string>
+    <string name="option_update_auto_switch">otomatik kontrol güncelleme anahtarı</string>
+    <string name="option_update_info_last_version">En son sürümü kullanıyorsunuz</string>
+    <string name="option_update_info_check_error">Kontrol başarısız oldu, lütfen daha sonra tekrar deneyin</string>
+    <string name="option_update_info_find_new">Yeni bir sürüm keşfettiğinizde yükseltme yapmanız gerekiyor mu\?</string>
+    <string name="str_cancel">İptal</string>
+    <string name="str_confirm">Onaylamak</string>
+    <string name="option_update_ok">Güncelleştirmek</string>
+    <string name="str_other_app">Diğer yazılım</string>
+    <string name="option_language_system">Sistem varsayılanı</string>
+    <string name="option_add_items">Öğe ekleme</string>
+    <string name="option_delete_items">Öğeleri silme</string>
+    <string name="option_exists_item_and_must_delete">Yeni öğe eklenebilmesi için önce mevcut öğenin silinmesi gerekir</string>
+
+</resources>

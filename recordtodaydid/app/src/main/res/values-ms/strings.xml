@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Rekod Hari IniDid</string>
+    <string name="title_home">utama</string>
+    <string name="title_option">pilihan</string>
+    <string name="title_about">tentang</string>
+    <string name="str_thanks">terima kasih kerana menggunakan aplikasi ini dan berharap anda boleh menderma kepada kami</string>
+    <string name="str_privacy">pernyataan privasi</string>
+    <string name="str_statement">perisian ini adalah perisian percuma, sangat mementingkan dasar privasi pengguna, menghormati hak cipta dan mematuhi undang-undang dan peraturan yang berkaitan, sila baca dan bersetuju dengan teliti sebelum terus menggunakannya. 1. Perisian ini berjanji dan mematuhi untuk tidak mengumpul, menyimpan, atau mendedahkan maklumat peribadi pengguna, termasuk tetapi tidak terhad kepada akaun pengguna, buku alamat, nombor IMEI, alamat MAC, alamat IP, dsb. 2. Perisian memerlukan kebenaran yang wujud dalam komponen pengaturcaraan terbina dalam dan fungsi pelaksanaan. 3. Kandungan bahan yang digunakan dalam perisian ini adalah percuma atau dibenarkan oleh pemilik hak cipta, tetapi jika anda mendapati bahawa kandungan perisian ini melanggar hak cipta atau privasi anda, sila maklumkan kepada kami. xu777@outlook.com</string>
+    <string name="option_language">bahasa</string>
+    <string name="option_update_check">menyemak kemas kini</string>
+    <string name="option_update_auto_switch">memeriksa suis naik taraf secara automatik</string>
+    <string name="option_update_info_last_version">anda menggunakan versi terkini perisian</string>
+    <string name="option_update_info_check_error">semakan gagal, sila cuba lagi kemudian</string>
+    <string name="option_update_info_find_new">sama ada untuk menaik taraf versi baru perisian</string>
+    <string name="str_cancel">Batal</string>
+    <string name="option_update_ok">Kemaskini terakhir</string>
+    <string name="str_other_app">perisian lain</string>
+    <string name="option_language_system">lalai sistem</string>
+    <string name="str_confirm">Mengesahkan</string>
+    <string name="option_add_items">Tambah item</string>
+    <string name="option_delete_items">Padamkan item</string>
+    <string name="option_exists_item_and_must_delete">Item sedia ada mesti dipadamkan sebelum item baharu boleh ditambah</string>
+</resources>

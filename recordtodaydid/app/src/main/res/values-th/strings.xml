@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RecordTodayDid</string>
+    <string name="title_home">หลัก</string>
+    <string name="title_option">ตัวเลือก</string>
+    <string name="title_about">เกี่ยวกับ</string>
+    <string name="str_thanks">ขอขอบคุณที่ใช้แอพนี้และหวังว่าคุณจะบริจาคเงินให้เราได้</string>
+    <string name="str_privacy">คำชี้แจงความเป็นส่วนตัว</string>
+    <string name="str_statement">ซอฟต์แวร์นี้เป็นซอฟต์แวร์ฟรีให้ความสําคัญอย่างยิ่งกับนโยบายความเป็นส่วนตัวของผู้ใช้เคารพลิขสิทธิ์และปฏิบัติตามกฎหมายและข้อบังคับที่เกี่ยวข้องอย่างเคร่งครัดโปรดอ่านและตกลงอย่างละเอียดก่อนใช้งานต่อไป 1. ซอฟต์แวร์สัญญาและปฏิบัติตามที่จะไม่เก็บรวบรวม จัดเก็บ หรือเปิดเผยข้อมูลส่วนตัวของผู้ใช้ รวมถึงแต่ไม่จํากัดเพียงบัญชี สมุดที่อยู่ หมายเลข IMEI ที่อยู่ MAC ที่อยู่ IP ฯลฯ ของผู้ใช้ 2. ซอฟต์แวร์ต้องการการอนุญาตที่มีอยู่ในส่วนประกอบการเขียนโปรแกรมในตัวและฟังก์ชันการดําเนินการ 3. เนื้อหาของเนื้อหาที่ใช้ในซอฟต์แวร์นี้ฟรีหรือได้รับอนุญาตจากเจ้าของลิขสิทธิ์ แต่หากคุณพบว่าเนื้อหาของซอฟต์แวร์นี้ละเมิดลิขสิทธิ์หรือความเป็นส่วนตัวของคุณ โปรดแจ้งให้เราทราบ xu777@outlook.com</string>
+    <string name="option_language">ภาษา</string>
+    <string name="option_update_check">ตรวจสอบการอัปเดต</string>
+    <string name="option_update_auto_switch">สวิตช์ตรวจสอบการอัปเดตอัตโนมัติ</string>
+    <string name="option_update_info_last_version">คุณกำลังใช้เวอร์ชันล่าสุด</string>
+    <string name="option_update_info_check_error">การตรวจสอบล้มเหลว โปรดลองอีกครั้งในภายหลัง</string>
+    <string name="option_update_info_find_new">ค้นพบแอปเวอร์ชันใหม่และดูว่าจำเป็นต้องอัปเดตหรือไม่</string>
+    <string name="str_cancel">ยกเลิก</string>
+    <string name="option_update_ok">อัพเดต</string>
+    <string name="str_other_app">ซอฟต์แวร์อื่น ๆ</string>
+    <string name="option_language_system">ค่าเริ่มต้นของระบบ</string>
+    <string name="str_confirm">ยืนยัน</string>
+    <string name="option_add_items">เพิ่มรายการ</string>
+    <string name="option_delete_items">ลบรายการ</string>
+    <string name="option_exists_item_and_must_delete">ต้องลบรายการที่มีอยู่ก่อนจึงจะสามารถเพิ่มรายการใหม่ได้</string>
+</resources>

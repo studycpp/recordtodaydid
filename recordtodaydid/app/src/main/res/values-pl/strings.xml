@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RecordTodayDid</string>
+    <string name="title_home">główny</string>
+    <string name="title_option">opcja</string>
+    <string name="title_about">około</string>
+    <string name="str_thanks">Dziękujemy za korzystanie z tej aplikacji i mamy nadzieję, że możesz przekazać nam darowiznę</string>
+    <string name="str_privacy">Polityka prywatności</string>
+    <string name="str_statement">To oprogramowanie jest darmowym oprogramowaniem, przywiązuje dużą wagę do polityki prywatności użytkownika, szanuje prawa autorskie i ściśle przestrzega odpowiednich praw i przepisów, prosimy o uważne przeczytanie i wyrażenie zgody przed dalszym użytkowaniem. 1. Oprogramowanie obiecuje i przestrzega zasady niegromadzenia, przechowywania ani nie ujawniania prywatnych informacji użytkownika, w tym między innymi konta użytkownika, książki adresowej, numeru IMEI, adresu MAC, adresu IP itp. 2. Oprogramowanie wymaga uprawnień, które są nieodłącznie związane z wbudowanymi komponentami programowania i funkcjami wykonawczymi. 3. Zawartość materiałów użytych w tym oprogramowaniu jest bezpłatna lub autoryzowana przez właściciela praw autorskich, ale jeśli stwierdzisz, że zawartość tego oprogramowania narusza Twoje prawa autorskie lub prywatność, poinformuj nas o tym. xu777@outlook.com</string>
+    <string name="option_language">Język</string>
+    <string name="option_update_check">Sprawdź dostępność aktualizacji</string>
+    <string name="option_update_auto_switch">Automatycznie sprawdzaj dostępność przełącznika uaktualnienia</string>
+    <string name="option_update_info_last_version">Korzystasz z najnowszej wersji oprogramowania</string>
+    <string name="option_update_info_check_error">Sprawdzanie nie powiodło się, spróbuj ponownie później</string>
+    <string name="option_update_info_find_new">czy uaktualnić nową wersję oprogramowania</string>
+    <string name="str_cancel">Anuluj</string>
+    <string name="option_update_ok">Aktualizacja</string>
+    <string name="str_other_app">Inne oprogramowanie</string>
+    <string name="option_language_system">Domyślne ustawienia systemowe</string>
+    <string name="str_confirm">Potwierdzić</string>
+    <string name="option_add_items">Dodawanie elementów</string>
+    <string name="option_delete_items">Usuwanie elementów</string>
+    <string name="option_exists_item_and_must_delete">Istniejący element musi zostać usunięty, zanim będzie można dodać nowy element</string>
+</resources>

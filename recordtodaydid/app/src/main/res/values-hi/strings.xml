@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RecordTodayDid</string>
+    <string name="title_home">प्राथमिक</string>
+    <string name="title_option">विकल्प</string>
+    <string name="title_about">के बारे में</string>
+    <string name="str_thanks">इस ऐप का उपयोग करने के लिए धन्यवाद और आशा है कि आप हमें दान कर सकते हैं</string>
+    <string name="str_privacy">गोपनीयता कथन</string>
+    <string name="str_statement">यह सॉफ़्टवेयर मुफ़्त सॉफ़्टवेयर है, उपयोगकर्ता की गोपनीयता नीति को बहुत महत्व देता है, कॉपीराइट का सम्मान करता है और प्रासंगिक कानूनों और विनियमों का सख्ती से पालन करता है, कृपया उपयोग जारी रखने से पहले ध्यान से पढ़ें और सहमत हों। 1. सॉफ्टवेयर उपयोगकर्ता की निजी जानकारी को एकत्र, संग्रहीत या प्रकट नहीं करने का वादा करता है और उसका पालन करता है, जिसमें उपयोगकर्ता के खाते, पता पुस्तिका, IMEI नंबर, मैक पता, आईपी पता आदि शामिल हैं, लेकिन इन्हीं तक सीमित नहीं है। 2. सॉफ़्टवेयर को उन अनुमतियों की आवश्यकता होती है जो अंतर्निहित प्रोग्रामिंग घटकों और निष्पादन कार्यों में निहित होती हैं। 3. इस सॉफ़्टवेयर में उपयोग की गई सामग्री कॉपीराइट स्वामी द्वारा निःशुल्क या अधिकृत है, लेकिन यदि आप पाते हैं कि इस सॉफ़्टवेयर की सामग्री आपके कॉपीराइट या गोपनीयता का उल्लंघन करती है, तो कृपया हमें बताएँ। xu777@outlook.com</string>
+    <string name="option_language">भाषा</string>
+    <string name="option_update_check">अपडेट के लिए जांच</string>
+    <string name="option_update_auto_switch">स्वचालित रूप से अपग्रेड स्विच की जांच करें</string>
+    <string name = "option_update_info_last_version">आप सॉफ़्टवेयर का नवीनतम संस्करण उपयोग कर रहे हैं</string>
+    <string name="option_update_info_check_error">जाँच विफल रही, कृपया बाद में पुन: प्रयास करें</string>
+    <string name="option_update_info_find_new">कि सॉफ़्टवेयर के नए संस्करण को अपग्रेड करना है या नहीं</string>
+    <string name="str_cancel">रद्द</string>
+    <string name="option_update_ok">आधुनिकीकरणअ</string>
+    <string name="str_other_app">अन्य सॉफ्टवेयर</string>
+    <string name="option_language_system">सिस्टम डिफ़ॉल्ट</string>
+    <string name="str_confirm">पुष्टि करें</string>
+    <string name="option_add_items">आइटम जोड़ें</string>
+    <string name="option_delete_items">आइटम हटाएँ</string>
+    <string name="option_exists_item_and_must_delete">नया आइटम जोड़े जा सकने से पहले मौजूदा आइटम हटाया जाना आवश्यक है</string>
+</resources>

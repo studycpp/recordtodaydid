@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Rekam Hari IniDid</string>
+    <string name="title_home">Utama</string>
+    <string name="title_option">Pilihan</string>
+    <string name="title_about">Tentang</string>
+    <string name="str_thanks">Terima kasih telah menggunakan aplikasi ini dan berharap Anda dapat berdonasi kepada kami</string>
+    <string name="str_privacy">Pernyataan Privasi</string>
+    <string name="str_statement">Perangkat lunak ini adalah perangkat lunak gratis, sangat mementingkan kebijakan privasi pengguna, menghormati hak cipta dan secara ketat mematuhi hukum dan peraturan yang relevan, harap baca dan setujui dengan cermat sebelum melanjutkan penggunaan. 1. Perangkat lunak berjanji dan mematuhi untuk tidak mengumpulkan, menyimpan, atau mengungkapkan informasi pribadi pengguna, termasuk namun tidak terbatas pada akun pengguna, buku alamat, nomor IMEI, alamat MAC, alamat IP, dll. 2. Perangkat lunak memerlukan izin yang melekat pada komponen pemrograman bawaan dan fungsi eksekusi. 3. Konten materi yang digunakan dalam perangkat lunak ini gratis atau diizinkan oleh pemilik hak cipta, tetapi jika Anda menemukan bahwa konten perangkat lunak ini melanggar hak cipta atau privasi Anda, beri tahu kami. xu777@outlook.com</string>
+    <string name="option_language">Bahasa</string>
+    <string name="option_update_check">Periksa pembaruan</string>
+    <string name="option_update_auto_switch">sakelar pembaruan pemeriksaan otomatis</string>
+    <string name="option_update_info_last_version">Anda menggunakan versi terbaru</string>
+    <string name="option_update_info_check_error">Pemeriksaan gagal, coba lagi nanti</string>
+    <string name="option_update_info_find_new">Menemukan versi baru, apakah Anda perlu memutakhirkan</string>
+    <string name="str_cancel">Membatalkan</string>
+    <string name="str_confirm">Mengkonfirmasi</string>
+    <string name="option_update_ok">Pemutakhiran</string>
+    <string name="str_other_app">Perangkat lunak lainnya</string>
+    <string name="option_language_system">Default Sistem</string>
+    <string name="option_add_items">Tambahkan item</string>
+    <string name="option_delete_items">Menghapus item</string>
+    <string name="option_exists_item_and_must_delete">Item yang ada harus dihapus sebelum item baru dapat ditambahkan</string>
+
+</resources>

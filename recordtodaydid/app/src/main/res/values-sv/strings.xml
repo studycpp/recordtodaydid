@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RecordTodayDid</string>
+    <string name="title_home">huvud</string>
+    <string name="title_option">Alternativ</string>
+    <string name="title_about">Om</string>
+    <string name="str_thanks">Tack för att du använder denna applikation och hoppas att du kan donera till oss</string>
+    <string name="str_privacy">Sekretesspolicy</string>
+    <string name="str_statement">Denna programvara är fri programvara, lägger stor vikt vid användarens integritetspolicy, respekterar upphovsrätt och följer strikt relevanta lagar och förordningar, läs och godkänn noggrant innan du fortsätter att använda. 1. Programvaran lovar och förbinder sig att inte samla in, lagra eller avslöja användarens privata information, inklusive men inte begränsat till användarens konto, adressbok, IMEI-nummer, MAC-adress, IP-adress etc. 2. Programvaran kräver behörigheter som är inneboende i de inbyggda programmeringskomponenterna och exekveringsfunktionerna. 3. Innehållet i materialet som används i denna programvara är fritt eller godkänt av upphovsrättsinnehavaren, men om du upptäcker att innehållet i denna programvara bryter mot din upphovsrätt eller integritet, vänligen meddela oss. xu777@outlook.com</string>
+    <string name="option_language">Språk</string>
+    <string name="option_update_check">Sök efter uppdatering</string>
+    <string name="option_update_auto_switch">automatisk kontroll av uppdateringsomkopplare</string>
+    <string name="option_update_info_last_version">Du använder den senaste versionen</string>
+    <string name="option_update_info_check_error">Kontrollen misslyckades, försök igen senare</string>
+    <string name="option_update_info_find_new">Upptäcker en ny version, behöver du uppgradera</string>
+    <string name="str_cancel">Annullera</string>
+    <string name="str_confirm">Bekräfta</string>
+    <string name="option_update_ok">Uppdatera</string>
+    <string name="str_other_app">Annan programvara</string>
+    <string name="option_language_system">Systemstandard</string>
+    <string name="option_add_items">Lägg till objekt</string>
+    <string name="option_delete_items">Ta bort objekt</string>
+    <string name="option_exists_item_and_must_delete">Befintligt objekt måste tas bort innan det nya objektet kan läggas till</string>
+
+</resources>

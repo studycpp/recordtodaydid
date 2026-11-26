@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RecordTodayDid</string>
+    <string name="title_home">Main</string>
+    <string name="title_option">Vaihtoehto</string>
+    <string name="title_about">Noin</string>
+    <string name="str_thanks">Kiitos, että käytit tätä sovellusta ja toivomme, että voit lahjoittaa meille</string>
+    <string name="str_privacy">Tietosuojalausunto</string>
+    <string name="str_statement">Tämä ohjelmisto on vapaa ohjelmisto, pitää erittäin tärkeänä käyttäjän tietosuojakäytäntöä, kunnioittaa tekijänoikeuksia ja noudattaa tiukasti asiaankuuluvia lakeja ja määräyksiä, lue ja hyväksy huolellisesti ennen käytön jatkamista. 1. Ohjelmisto lupaa ja noudattaa olla keräämättä, tallentamatta tai paljastamatta käyttäjän yksityisiä tietoja, mukaan lukien, mutta ei rajoittuen, käyttäjän tili, osoitekirja, IMEI-numero, MAC-osoite, IP-osoite jne. 2. Ohjelmisto vaatii käyttöoikeuksia, jotka ovat luontaisia sisäänrakennetuille ohjelmointikomponenteille ja suoritustoiminnoille. 3. Tässä ohjelmistossa käytettyjen materiaalien sisältö on ilmaista tai tekijänoikeuden omistajan valtuuttamaa, mutta jos huomaat, että tämän ohjelmiston sisältö loukkaa tekijänoikeuksiasi tai yksityisyyttäsi, ilmoita siitä meille. xu777@outlook.com</string>
+    <string name="option_language">Kieli</string>
+    <string name="option_update_check">Tarkista päivitykset</string>
+    <string name="option_update_auto_switch">automaattisen tarkistuksen päivityskytkin</string>
+    <string name="option_update_info_last_version">Käytät uusinta versiota</string>
+    <string name="option_update_info_check_error">Tarkistus epäonnistui, yritä myöhemmin uudelleen</string>
+    <string name="option_update_info_find_new">Löytääksesi uuden version, sinun täytyy päivittää</string>
+    <string name="str_cancel">Peruuttaa</string>
+    <string name="str_confirm">Vahvistaa</string>
+    <string name="option_update_ok">Päivittää</string>
+    <string name="str_other_app">Muut ohjelmistot</string>
+    <string name="option_language_system">Järjestelmän oletusarvo</string>
+    <string name="option_add_items">Lisää kohteita</string>
+    <string name="option_delete_items">Poista kohteita</string>
+    <string name="option_exists_item_and_must_delete">Olemassa oleva kohde on poistettava, ennen kuin uusi kohde voidaan lisätä</string>
+
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RecordTodayDid</string>
+    <string name="title_home">chính</string>
+    <string name="title_option">tùy chọn</string>
+    <string name="title_about">về</string>
+    <string name="str_thanks">cảm ơn bạn đã sử dụng ứng dụng này và hy vọng bạn có thể quyên góp cho chúng tôi</string>
+    <string name="str_privacy">điều khoản về quyền riêng tư</string>
+    <string name="str_statement">Phần mềm này là phần mềm miễn phí, và chính sách bảo mật của người dùng là rất quan trọng, và bản quyền được tôn trọng và các quy định pháp lý có liên quan được tuân thủ nghiêm ngặt. Vui lòng đọc kỹ và đồng ý trước khi tiếp tục sử dụng. 1. Phần mềm hứa hẹn và tuân thủ không thu thập, lưu trữ hoặc tiết lộ thông tin cá nhân của người dùng, bao gồm nhưng không giới hạn ở tài khoản, sổ địa chỉ, số IMEI, địa chỉ MAC, địa chỉ IP, v.v. 2. Các quyền theo yêu cầu của phần mềm vốn có trong các thành phần lập trình tích hợp và chức năng điều hành. 3. Nội dung của các tài liệu được sử dụng trong phần mềm này là miễn phí hoặc được chủ sở hữu bản quyền cho phép, nhưng nếu bạn thấy rằng nội dung của phần mềm này vi phạm bản quyền hoặc quyền riêng tư của bạn, vui lòng cho chúng tôi biết. xu777@outlook.com</string>
+    <string name="option_language">ngôn ngữ</string>
+    <string name="option_update_check">kiểm tra các bản cập nhật</string>
+    <string name="option_update_auto_switch">tự động kiểm tra các công tắc nâng cấp</string>
+    <string name="option_update_info_last_version">bạn đang sử dụng phiên bản mới nhất của phần mềm</string>
+    <string name="option_update_info_check_error">kiểm tra không thành công, vui lòng thử lại sau</string>
+    <string name="option_update_info_find_new">có nên nâng cấp phiên bản mới của phần mềm hay không</string>
+    <string name="str_cancel">Hủy</string>
+    <string name="option_update_ok">Cập nhật</string>
+    <string name="str_other_app">phần mềm khác</string>
+    <string name="option_language_system">mặc định hệ thống</string>
+    <string name="str_confirm">Xác nhận</string>
+    <string name="option_add_items">Thêm mục</string>
+    <string name="option_delete_items">Xóa mục</string>
+    <string name="option_exists_item_and_must_delete">Mục hiện có phải bị xóa trước khi có thể thêm mục mới</string>
+
+</resources>
