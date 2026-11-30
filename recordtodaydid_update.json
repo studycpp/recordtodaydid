@@ -1,6 +1,8 @@
 {
-  "version_code":108,
-  "version_filename":"recordtodaydid_v1.08.apk",
-  "version_info":"v1.08\n1.Detail optimization",
-  "download_url":"https://raw.githubusercontent.com/studycpp/recordtodaydid/main/recordtodaydid.apk"
+  "version_code":200,
+  "version_filename":"recordtodaydid_v2.00.apk",
+  "version_info":"v2.00\n 全新构架 new framework",
+  "version_info2":"v2.00\n 全新构架 new framework",
+  "download_url":"https://gitee.com/studycpp/recordtodaydid/releases/download/v2.00/recordtodaydid_v2.00.apk",
+  "download_url2":"https://github.com/studycpp/recordtodaydid/releases/download/v2.00/recordtodaydid_v2.00.apk"
 }
